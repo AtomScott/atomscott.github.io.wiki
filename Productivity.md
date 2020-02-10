@@ -4,5 +4,6 @@
 * [Progress, Precision and Profit](https://medium.com/drury/the-elon-musk-productivity-email-ad84fc2426cd) - Elon Musk
 * [Pmarca Guide to Personal Productivity](https://pmarchive.com/guide_to_personal_productivity.html) - Mark Andreessen
 * [Maker's Schedule, Manager's Schedule](http://www.paulgraham.com/makersschedule.html) - Paul Graham
+* [Structured Procastination](http://www.structuredprocrastination.com/) - John Perry
 
 
