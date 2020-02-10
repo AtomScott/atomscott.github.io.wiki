@@ -1,0 +1,8 @@
+## Articles
+
+* [Productivity](https://blog.samaltman.com/productivity) - Sam Altman
+* [Progress, Precision and Profit](https://medium.com/drury/the-elon-musk-productivity-email-ad84fc2426cd) - Elon Musk
+* [Pmarca Guide to Personal Productivity] - Mark Andreessen
+* [Maker's Schedule, Manager's Schedule](http://www.paulgraham.com/makersschedule.html) - Paul Graham
+
+
