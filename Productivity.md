@@ -7,4 +7,4 @@
 * [Maker's Schedule, Manager's Schedule](http://www.paulgraham.com/makersschedule.html) - Paul Graham
 * [Structured Procastination](http://www.structuredprocrastination.com/) - John Perry
 
-
+*[Blogs on productivity & grad school](http://matt.might.net/articles/) - Matt Might
