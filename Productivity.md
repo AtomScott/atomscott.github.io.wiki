@@ -1,3 +1,13 @@
+## Things I think are important (and sort of work).
+
+### Sleep
+* Force yourself to wake up - Don't expect yourself to wake up *naturally*. Sleep is probably similar to food, we'll all be fat if we didn't restrict ourselves.
+* Regularity is important.
+* Set aside time to go to sleep.
+
+### Focus
+* Take short breaks.
+
 ## General Articles
 
 * [Productivity](https://blog.samaltman.com/productivity) - Sam Altman
