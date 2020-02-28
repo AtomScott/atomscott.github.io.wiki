@@ -10,3 +10,4 @@ See your progress.
 * [筋トレ](https://docs.google.com/spreadsheets/d/1xcVJ3Smg9nl_3seuOe7fOYHNC4LOEQ3z-DkQrolCecg/edit#gid=0)
 * [Research Surveys](https://football-ai-research.github.io/research-papers/#/)
 * [Quantified Self](https://docs.google.com/spreadsheets/d/1FLNNASz9w-QX2K6D5AIlLECpyOtmT31zlH3-wxHi5SA/edit?usp=sharing)
+* [atomlib](https://atomscott.github.io/atomlib/)
