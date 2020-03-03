@@ -11,3 +11,4 @@ See your progress.
 * [Research Surveys](https://football-ai-research.github.io/research-papers/#/)
 * [Quantified Self](https://docs.google.com/spreadsheets/d/1FLNNASz9w-QX2K6D5AIlLECpyOtmT31zlH3-wxHi5SA/edit?usp=sharing)
 * [atomlib](https://atomscott.github.io/atomlib/)
+* [To do list](https://docs.google.com/spreadsheets/d/1kXIqJ5Pk0g-KzoCj0tX0IZuHTxAoDow6nRPNUU0V3YM/edit#gid=1386834576
