@@ -8,6 +8,6 @@ I think the easiest way to use make a wiki is to use github! So here we are.
 
 See your progress.
 * [筋トレ](https://docs.google.com/spreadsheets/d/1xcVJ3Smg9nl_3seuOe7fOYHNC4LOEQ3z-DkQrolCecg/edit#gid=0)
-* [Research Surveys](https://football-ai-research.github.io/research-papers/#/) [Spreadsheet](https://docs.google.com/spreadsheets/d/1RpC6J7hbwLpry083b8ReEgVBtN-bi2L2jmqfK_ptDxw/edit#gid=2090435060)
+* [Research Surveys](https://football-ai-research.github.io/research-papers/#/) / [Spreadsheet](https://docs.google.com/spreadsheets/d/1RpC6J7hbwLpry083b8ReEgVBtN-bi2L2jmqfK_ptDxw/edit#gid=2090435060)
 * [atomlib](https://atomscott.github.io/atomlib/)
 * [To do list](https://docs.google.com/spreadsheets/d/1lsiZKJldmZXlxjb9UvyOX9l77mJzSqScWTozOIfIg5k/edit#gid=1386834576)
